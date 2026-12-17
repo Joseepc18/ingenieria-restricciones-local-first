@@ -1,7 +1,7 @@
 # Aplicaciones Local-First / Offline-First — pruebas de concepto
 
 Escenario: empresa de mantenimiento con técnicos que trabajan en sótanos y zonas rurales sin señal.
-Ver `foro_post.md` (texto de la entrega) y `guion_video.md` (guion del video).
+Ver `foro_post.md` (texto de la entrega).
 
 ## Contenido
 

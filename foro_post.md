@@ -119,4 +119,4 @@ El cálculo del estado crece de forma lineal porque recorre todo el log.
 
 ## 6. Recursos y evidencias
 
-[Enlace al repositorio o carpeta compartida] — contiene `poc/sync_core.py`, `poc/experimentos.py`, `evidencias/resultados.json`, `evidencias/salida_experimentos.txt`, el diagrama de arquitectura (`README.md`) y el guion del video.
+[Enlace al repositorio o carpeta compartida] — contiene `poc/sync_core.py`, `poc/experimentos.py`, `evidencias/resultados.json`, `evidencias/salida_experimentos.txt` y el diagrama de arquitectura (`README.md`).
