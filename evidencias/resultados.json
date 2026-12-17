@@ -1,0 +1,126 @@
+{
+  "E1_continuidad_sin_conexion": {
+    "acciones_offline": 100,
+    "operaciones_encoladas": 400,
+    "latencia_local_ms_media": 10.75,
+    "latencia_local_ms_p95": 12.18,
+    "app_solo_online_exitos": "0/10",
+    "estado_sobrevive_a_reinicio": true,
+    "sync_al_reconectar_ok": true,
+    "sync_segundos": 0.053,
+    "pendientes_tras_sync": 0,
+    "stock_final_en_otro_dispositivo": 400,
+    "stock_esperado": 400,
+    "dispositivos_convergen": true
+  },
+  "E2_ediciones_concurrentes": {
+    "record": {
+      "ensayos": 300,
+      "ensayos_con_edicion_perdida_%": 40.3,
+      "ediciones_perdidas_total": 134,
+      "ensayos_con_stock_incorrecto_%": 66.7,
+      "error_medio_de_stock_unidades": 3.71,
+      "ensayos_donde_divergen_%": 0.0
+    },
+    "field": {
+      "ensayos": 300,
+      "ensayos_con_edicion_perdida_%": 0.0,
+      "ediciones_perdidas_total": 0,
+      "ensayos_con_stock_incorrecto_%": 0.0,
+      "error_medio_de_stock_unidades": 0,
+      "ensayos_donde_divergen_%": 0.0
+    }
+  },
+  "E3_respuesta_perdida_1": {
+    "ingenua (sin ids de operación)": {
+      "respuestas_perdidas": 1,
+      "entradas_en_log_servidor": 61,
+      "entradas_esperadas": 31,
+      "stock_final": 40,
+      "stock_esperado": 70
+    },
+    "dedup solo en cliente": {
+      "respuestas_perdidas": 1,
+      "entradas_en_log_servidor": 61,
+      "entradas_esperadas": 31,
+      "stock_final": 70,
+      "stock_esperado": 70
+    },
+    "servidor idempotente (op_id único)": {
+      "respuestas_perdidas": 1,
+      "entradas_en_log_servidor": 31,
+      "entradas_esperadas": 31,
+      "stock_final": 70,
+      "stock_esperado": 70
+    }
+  },
+  "E3_respuesta_perdida_3": {
+    "ingenua (sin ids de operación)": {
+      "respuestas_perdidas": 3,
+      "entradas_en_log_servidor": 121,
+      "entradas_esperadas": 31,
+      "stock_final": -20,
+      "stock_esperado": 70
+    },
+    "dedup solo en cliente": {
+      "respuestas_perdidas": 3,
+      "entradas_en_log_servidor": 121,
+      "entradas_esperadas": 31,
+      "stock_final": 70,
+      "stock_esperado": 70
+    },
+    "servidor idempotente (op_id único)": {
+      "respuestas_perdidas": 3,
+      "entradas_en_log_servidor": 31,
+      "entradas_esperadas": 31,
+      "stock_final": 70,
+      "stock_esperado": 70
+    }
+  },
+  "E4_relojes_desfasados": {
+    "reloj del dispositivo": {
+      "causal_valor_final": "en_proceso",
+      "causal_correcto": false,
+      "concurrente_valor_final": "B (editó primero)",
+      "concurrente_gana_el_ultimo_real": false,
+      "concurrente_conflicto_detectado": [
+        "visit:V1.estado"
+      ]
+    },
+    "con HLC": {
+      "causal_valor_final": "completada",
+      "causal_correcto": true,
+      "concurrente_valor_final": "B (editó primero)",
+      "concurrente_gana_el_ultimo_real": false,
+      "concurrente_conflicto_detectado": [
+        "visit:V1.estado"
+      ]
+    }
+  },
+  "E5_escala": {
+    "1000 operaciones": {
+      "sync_ok": true,
+      "registro_local_s": 0.02,
+      "subida_s": 0.1,
+      "descarga_dispositivo_nuevo_s": 0.04,
+      "calculo_de_estado_s": 0.01,
+      "bd_servidor_MB": 0.2
+    },
+    "10000 operaciones": {
+      "sync_ok": true,
+      "registro_local_s": 0.22,
+      "subida_s": 0.56,
+      "descarga_dispositivo_nuevo_s": 0.26,
+      "calculo_de_estado_s": 0.062,
+      "bd_servidor_MB": 2.1
+    },
+    "50000 operaciones": {
+      "sync_ok": true,
+      "registro_local_s": 1.02,
+      "subida_s": 2.91,
+      "descarga_dispositivo_nuevo_s": 1.12,
+      "calculo_de_estado_s": 0.354,
+      "bd_servidor_MB": 10.6
+    }
+  }
+}
