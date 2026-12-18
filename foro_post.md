@@ -120,7 +120,7 @@ El cálculo del estado crece de forma lineal porque recorre todo el log.
 
 ## 5. Video explicativo y demostrativo
 
-[Enlace al video]
+https://drive.google.com/file/d/1wC_-m38eMjmlhRfUHwM25zBqPwxFB3hv/view?usp=drive_link
 
 ## 6. Recursos y evidencias
 
